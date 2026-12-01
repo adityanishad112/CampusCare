@@ -8,6 +8,7 @@
 [![Docker](https://img.shields.io/badge/Container-Docker_Compose-2496ED.svg?style=flat&logo=docker)](https://docker.com)
 
 A production-grade, full-stack campus issue reporting and resolution platform engineered as a 4th-Year Computer Science & Engineering Capstone Project. CampusCare replaces traditional manual grievance registers and scattered email threads with an automated, intelligent, and transparent workflow powered by natural language processing and machine learning.
+
 Live Demo: https://campuscare-frontend-4exv.onrender.com
 ---
 
